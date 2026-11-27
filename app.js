@@ -6,18 +6,18 @@ const portfolio = {
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
+        "nome": "Lenaldo Vinicius Silva de Souza",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
+        "resumo": "Aspirante a gamedev.",
         "foto": "./assets/avatar-placeholder.png",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/LenaldoSouza"
             },
             {
                 "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "url": "https://www.linkedin.com/in/lenaldo-vinícius-silva-de-souza-a84766435"
             }
         ]
     },
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Pretendo me tornar gamedev. Atualmente aprendendo a utilizar a Godot e programar em GD script."
         },
         {
             "id": "habilidades",
@@ -36,7 +36,9 @@ const portfolio = {
                 "HTML & CSS",
                 "JavaScript",
                 "Git & GitHub",
-                "Lógica de Programação"
+                "Lógica de Programação",
+                "POO",
+                "GD script"
             ]
         },
         {
@@ -45,22 +47,15 @@ const portfolio = {
             "tipo": "cards",
             "itens": [
                 {
-                    "titulo": "Projeto Exemplo 1",
-                    "descricao": "Breve descrição do que o projeto faz e qual problema resolve.",
+                    "titulo": "appReversotask[ClinicaSenai]",
+                    "descricao": "Projeto de estudo educacional para Scaffolding.",
                     "tags": [
                         "HTML",
-                        "CSS"
+                        "CSS",
+                        "MVC",
+                        "Scaffolding"
                     ],
-                    "link": "https://github.com"
-                },
-                {
-                    "titulo": "Projeto Exemplo 2",
-                    "descricao": "Outro projeto que você desenvolveu durante o curso ou por conta própria.",
-                    "tags": [
-                        "JavaScript",
-                        "API"
-                    ],
-                    "link": "#"
+                    "link": "https://github.com/LenaldoSouza/appReversotask"
                 }
             ]
         }
