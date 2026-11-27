@@ -7,7 +7,7 @@ const portfolio = {
     },
     "perfil": {
         "nome": "Lenaldo Vinicius Silva de Souza",
-        "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
+        "cargo": "Estudante de Tecnologia | Desenvolvedor",
         "resumo": "Aspirante a gamedev.",
         "foto": "./assets/avatar-placeholder.png",
         "links": [
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Pretendo me tornar gamedev. Atualmente aprendendo a utilizar a Godot e programar em GD script."
+            "conteudo": "Pretendo me tornar gamedev. Atualmente aprendendo a utilizar a Godot e programar em GD script. Pretendo aprender a programar em Lua script."
         },
         {
             "id": "habilidades",
