@@ -51,7 +51,7 @@ const portfolio = {
                     "descricao": "Projeto de estudo educacional para Scaffolding.",
                     "tags": [
                         "HTML",
-                        "CSS",
+                        "C#",
                         "MVC",
                         "Scaffolding"
                     ],
